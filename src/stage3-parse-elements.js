@@ -4,8 +4,8 @@
 
 import path from "node:path";
 import fs from "node:fs";
-import { MU_EARTH_KM3_S2 } from "./stage1-setup.js";
-import { IN_DIR, extractInputs, readGpJson } from "./stage2-load-gp.js";
+import { MU_EARTH_KM3_S2, IN_DIR } from "./stage1-setup.js";
+import { extractInputs, readGpJson } from "./stage2-load-gp.js";
 
 const DEG_TO_RAD = Math.PI / 180;
 const RAD_TO_DEG = 180 / Math.PI;

@@ -1,4 +1,3 @@
-cat <<'EOF' > src/stage1-setup.js
 // =====================================================================
 // Stage 1: Constants, workspace folders, and configuration
 // Satellite Orbit Explorer · built during Space Career Week 2026 · GNSS Academy
@@ -23,7 +22,7 @@ fs.mkdirSync(OUT_DIR, { recursive: true });
 // Simulation configuration
 export const STEP_SECONDS = 5;        // propagation time step [s]
 export const DURATION_HOURS = 24;     // propagation window [h]
-export const LIVE_GROUP = "GALILEO";       // optional extension: e.g. 'GALILEO' for live CelesTrak data
+export const LIVE_GROUP = "GALILEO";  // optional extension: e.g. 'GALILEO' for live CelesTrak data
 
 console.log(
   `Window: ${DURATION_HOURS} h at ${STEP_SECONDS} s steps | live data: ${
@@ -31,4 +30,3 @@ console.log(
   }`
 );
 console.log(`IN_DIR:  ${IN_DIR}\nOUT_DIR: ${OUT_DIR}`);
-EOF

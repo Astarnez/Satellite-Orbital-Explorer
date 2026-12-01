@@ -2,6 +2,7 @@ node_modules/
 satellite_orbits/IN/*
 satellite_orbits/OUT/*
 inputs/*
+!inputs/orbit_workshop_inputs*.zip
 !satellite_orbits/IN/.gitkeep
 !satellite_orbits/OUT/.gitkeep
 !inputs/.gitkeep
